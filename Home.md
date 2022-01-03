@@ -12,6 +12,8 @@ The idea behind this comes from my post *Debugging RTL/VCL Code with CodeSite* a
 
 There are a few options for the plug-in as shown below.
 
+![](https://github.com/DGH2112/Debugging-Tools/blob/Development/Images/DebugWithCodeSiteOptions.png)
+
 #GOT HERE EDITING#
 
 These options are as follows:
@@ -27,5 +29,7 @@ These options are as follows:
 ## Usage
 
 The usage is hopefully simple. You can either place the cursor over an identifier and that identifier (including any simple qualification) will be added to the breakpoint or you can select some text and that will be added to the breakpoint (updated with version 1.1).
+
+![](https://github.com/DGH2112/Debugging-Tools/blob/Development/Images/DebugWithCodeSiteBreakpoint.png)
 
 As you should be able to see above the selected identifier is added to both the CodeSite.Send() label and the variable as the template contained 2 %s (default).
