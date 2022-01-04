@@ -1,5 +1,3 @@
-# Debugging Tools
-
 ## Overview
 
 The is a RAD Studio IDE plug-in that contains a small collection of useful debugging tools for the RAD Studio IDE. It provides keyboard access to add a breakpoint and display the breakpoint editor dialogue. This tool also incorporates the [Debug with CodeSite](https://github.com/DGH2112/Debug-with-CodeSite) functionality which allows you to add an identifier/expression in the code editor as a breakpoint containing a CodeSite.Send() evaluation expression which then sends a message via CodeSite during debugging.
